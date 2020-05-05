@@ -17,9 +17,9 @@
  1.     private String createTime（创造时间）;
  1.     private String updateTime（修改时间）;
 ## token（用于登录鉴权的第二种方法，header认证）
-   private int tokenId;（*）
-    private String token;（token值）
-    private String tokenType;（用户身份类型）
-    private String createTime;
-    private String updateTime;
+  1.  private int tokenId;（*）
+1.     private String token;（token值）
+1.     private String tokenType;（用户身份类型）
+1.     private String createTime;
+1.     private String updateTime;
 
