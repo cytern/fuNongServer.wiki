@@ -17,6 +17,12 @@ userName pawword
 
 获取商品列表页码数 :> 
 
-     *   everyOne/getGoodPage             
+     *   everyOne/getGoodPage   
+
+获取商品详细信息 :>
+
+      everyOne/getGoodDetail/{goodId}   
+
+          
 
 
