@@ -10,9 +10,13 @@ userName pawword
 
 ***
 ### 商品管理
-获取商品列表 :
+
+获取商品列表 :> 
+
       *  everyOne/getGood/{pageIndex}     【pageindex为页码数从 1-n】
-获取商品列表页码数 :
+
+获取商品列表页码数 :> 
+
      *   everyOne/getGoodPage             
 
 
