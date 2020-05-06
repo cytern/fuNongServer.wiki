@@ -1,6 +1,9 @@
 api介绍文档
 ### 服务器地址
 http://62.234.29.109:2010
+
+### 跨域协定：本地localhost：8080
+
 ### 登录 :》 post
       login/loginEveryOne
 ### 提供：
@@ -27,6 +30,11 @@ userName pawword
 按类型获取商品列表分页：》 get
 
       everyOne/getTypeGood/{pageIndex}/{type}
+
+【ps：如果使用elui分页器，务必设定:page-size="1"
+ :total="maxPage"
+page-size 为一页的容量大小，maxpage为总条目数，因我返回值已经是页码，所以设置size为1
+】
 
 按类型获取推荐商品：》get
 
