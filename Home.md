@@ -1,7 +1,7 @@
 api介绍文档
 ### 服务器地址
 http://62.234.29.109:2010
-### 登录 :
+### 登录 :》 post
       login/loginEveryOne
 ### 提供：
 userName pawword
@@ -11,17 +11,35 @@ userName pawword
 ***
 ### 商品管理
 
-获取商品列表 :> 
+获取商品列表 :>get 
 
       *  everyOne/getGood/{pageIndex}     【pageindex为页码数从 1-n】
 
-获取商品列表页码数 :> 
+获取商品列表页码数 :> get
 
      *   everyOne/getGoodPage   
 
-获取商品详细信息 :>
+获取商品详细信息 :>get
 
-      everyOne/getGoodDetail/{goodId}   
+      everyOne/getGoodDetail/{goodId}  
+
+
+按类型获取商品列表分页：》 get
+
+      everyOne/getTypeGood/{pageIndex}/{type}
+
+按类型获取推荐商品：》get
+
+       everyOne/getAdviceGood/{type}
+
+获取全部推荐商品：》get
+
+       everyOne/getALLAdvice
+
+获取全部商品类型：》get
+ 
+       everyOne/getTypes
+ 
 
           
 
