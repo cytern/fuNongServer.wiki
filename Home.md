@@ -47,7 +47,10 @@ page-size 为一页的容量大小，maxpage为总条目数，因我返回值已
 获取全部商品类型：》get
  
        everyOne/getTypes
- 
+
+判断商品名是否重复：》get
+
+       represent/canUserGoodName/{goodName}
 
           
 
