@@ -56,3 +56,5 @@ page-size 为一页的容量大小，maxpage为总条目数，因我返回值已
 [文件上传下载](https://github.com/cytern/fuNongServer/wiki/%E6%96%87%E4%BB%B6%E4%B8%8A%E4%BC%A0%E4%B8%8B%E8%BD%BD)
 
 [订单](https://github.com/cytern/fuNongServer/wiki/%E8%AE%A2%E5%8D%95)
+
+[用户注册，删除，重名否](https://github.com/cytern/fuNongServer/wiki/%E7%94%A8%E6%88%B7%E6%B3%A8%E5%86%8C%E3%80%81%E5%88%A0%E9%99%A4)
