@@ -52,6 +52,40 @@ page-size 为一页的容量大小，maxpage为总条目数，因我返回值已
 
        represent/canUserGoodName/{goodName}
 
+
+添加商品：》post
+
+          represent/addGood
+
+需求参数：  goodname 【必须】
+           goodstatus 【非必须】
+           farmerid 【必须】
+           goodprice 【必须】
+          goodlocation 【必须】
+           representid 【必须】
+          goodnum 【必须】
+         goodsize 【必须】
+         goodurl 【必须】
+         goodtype 【必须】
+
+更新商品：》post 
+
+          represent/updateGood
+
+需求参数：  goodid 【必须】
+           goodname 【非必须】
+           goodstatus 【非必须】
+        
+           goodprice 【非必须】
+          goodlocation 【非必须】
+        
+          goodnum 【非必须】
+         goodsize 【非必须】
+         goodurl 【非必须】
+         goodtype 【非必须】
+           
+           
+
           
 [文件上传下载](https://github.com/cytern/fuNongServer/wiki/%E6%96%87%E4%BB%B6%E4%B8%8A%E4%BC%A0%E4%B8%8B%E8%BD%BD)
 
